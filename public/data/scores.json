@@ -2,6 +2,392 @@
   "schemaVersion": 1,
   "description": "Approved evidence-backed ratings keyed by TMDB movie ID. Films without a record remain Not Yet Rated.",
   "ratings": {
+    "1213227": {
+      "title": "Train",
+      "assessedAt": "2026-12-25",
+      "confidence": "Medium",
+      "scores": {
+        "writing": 49,
+        "emotion": 45,
+        "pacing": 54,
+        "performances": 66,
+        "rewatch": 48,
+        "critics": 51,
+        "audience": 72
+      },
+      "sources": [
+        {
+          "name": "M Suganth — The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/train/movie-review/136469722.cms",
+          "kind": "Lead critic",
+          "weight": 20
+        },
+        {
+          "name": "Malini Mannath",
+          "url": "https://malinimannath.wordpress.com/2026/12/06/review-train/",
+          "kind": "Second lead critic",
+          "weight": 20
+        },
+        {
+          "name": "India Today",
+          "url": "https://www.indiatoday.in/movies/reviews/story/train-movie-review-vijay-sethupathi-mysskin-investigative-thriller-3053924-2026-12-04",
+          "kind": "Additional critic",
+          "weight": 20
+        },
+        {
+          "name": "Filmfare",
+          "url": "https://www.filmfare.com/news/south/train-review-a-promising-premise-that-struggles-to-stay-on-track-87557.amp",
+          "kind": "Additional critic",
+          "weight": 20
+        },
+        {
+          "name": "IMDb audience ratings",
+          "url": "https://www.imdb.com/title/tt27192640/",
+          "kind": "Audience",
+          "weight": 10
+        },
+        {
+          "name": "BookMyShow audience ratings",
+          "url": "https://in.bookmyshow.com/movies/Coimbatore/train/ET00522201",
+          "kind": "Audience",
+          "weight": 10
+        }
+      ]
+    },
+    "1404362": {
+      "title": "Mr. Bhaarath",
+      "assessedAt": "2026-12-25",
+      "confidence": "Medium",
+      "scores": {
+        "writing": 59,
+        "emotion": 49,
+        "pacing": 63,
+        "performances": 65,
+        "rewatch": 60,
+        "critics": 58,
+        "audience": 88
+      },
+      "sources": [
+        {
+          "name": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/mr-bhaarath/movie-review/136650975.cms",
+          "kind": "Lead critic",
+          "weight": 20
+        },
+        {
+          "name": "Vishal Menon — The Hollywood Reporter India",
+          "url": "https://www.hollywoodreporterindia.com/amp/story/reviews/theatrical/mr-bhaarath-movie-review-sheldon-cooper-meets-suppandi-in-this-confusion-comedy",
+          "kind": "Second lead critic",
+          "weight": 20
+        },
+        {
+          "name": "India Today",
+          "url": "https://www.indiatoday.in/movies/reviews/story/mr-bhaarath-review-bhaaraths-oddball-charm-meets-hit-and-miss-comedy-on-screen-3059075-2026-12-11",
+          "kind": "Additional critic",
+          "weight": 40
+        },
+        {
+          "name": "IMDb audience ratings",
+          "url": "https://www.imdb.com/title/tt35063806/ratings/",
+          "kind": "Audience",
+          "weight": 10
+        },
+        {
+          "name": "BookMyShow audience ratings",
+          "url": "https://in.bookmyshow.com/movies/UTHI/mr-bhaarath/ET00509728",
+          "kind": "Audience",
+          "weight": 10
+        }
+      ]
+    },
+    "1503283": {
+      "title": "Makkal Kaavalan",
+      "assessedAt": "2026-12-25",
+      "confidence": "High",
+      "scores": {
+        "writing": 76,
+        "emotion": 82,
+        "pacing": 71,
+        "performances": 88,
+        "rewatch": 71,
+        "critics": 68,
+        "audience": 90
+      },
+      "sources": [
+        {
+          "name": "M Suganth — The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/makkal-kaavalan/movie-review/136484374.cms",
+          "kind": "Lead critic",
+          "weight": 20
+        },
+        {
+          "name": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/entertainment/review/2026/Dec/05/tamilreview2026dec04makkal-kaavalan-movie-review-a-biting-take-on-a-system-that-refuses-to-let-people-be",
+          "kind": "Second lead critic",
+          "weight": 20
+        },
+        {
+          "name": "The Hollywood Reporter India",
+          "url": "https://www.hollywoodreporterindia.com/amp/story/reviews/theatrical/makkal-kaavalan-movie-review-manikandan-stars-in-a-rousing-addition-to-the-dalit-cinema-cannon",
+          "kind": "Additional critic",
+          "weight": 14
+        },
+        {
+          "name": "India Today",
+          "url": "https://www.indiatoday.in/movies/reviews/story/makkal-kaavalan-review-manikandan-santhosh-kumar-caste-cop-drama-makes-a-point-misses-punch-3054140-2026-12-04",
+          "kind": "Additional critic",
+          "weight": 13
+        },
+        {
+          "name": "Filmfare",
+          "url": "https://www.filmfare.com/news/south/makkal-kaavalan-review-a-conventional-social-drama-with-a-compelling-central-conflict-87558.html",
+          "kind": "Additional critic",
+          "weight": 13
+        },
+        {
+          "name": "IMDb audience ratings",
+          "url": "https://www.imdb.com/title/tt43748976",
+          "kind": "Audience",
+          "weight": 10
+        },
+        {
+          "name": "BookMyShow audience ratings",
+          "url": "https://in.bookmyshow.com/movies/thsr/makkal-kaavalan/ET00519986",
+          "kind": "Audience",
+          "weight": 10
+        }
+      ]
+    },
+    "1648189": {
+      "title": "Arivu",
+      "assessedAt": "2026-12-25",
+      "confidence": "Medium",
+      "scores": {
+        "writing": 50,
+        "emotion": 65,
+        "pacing": 53,
+        "performances": 70,
+        "rewatch": 49,
+        "critics": 54,
+        "audience": 77
+      },
+      "sources": [
+        {
+          "name": "Roopa Radhakrishnan — The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/arivu/movie-review/136652654.cms",
+          "kind": "Lead critic",
+          "weight": 20
+        },
+        {
+          "name": "The New Indian Express",
+          "url": "https://www.newindianexpress.com/entertainment/review/2026/Dec/12/tamilreview2026dec11arivu-movie-review-vijay-kumar-barely-saves-a-good-story-from-sloppy-screenplay",
+          "kind": "Second lead critic",
+          "weight": 20
+        },
+        {
+          "name": "DT Next",
+          "url": "https://www.dtnext.in/story/entertainment/cinema/arivu-film-review-a-powerful-lesson-in-equality-and-education",
+          "kind": "Additional critic",
+          "weight": 20
+        },
+        {
+          "name": "Dinamalar",
+          "url": "https://www.dinamalar.com/cinemareview/3870",
+          "kind": "Additional critic",
+          "weight": 20
+        },
+        {
+          "name": "IMDb audience ratings",
+          "url": "https://www.imdb.com/title/tt41463014/",
+          "kind": "Audience",
+          "weight": 10
+        },
+        {
+          "name": "Letterboxd audience ratings",
+          "url": "https://letterboxd.com/film/arivu-2026/",
+          "kind": "Audience",
+          "weight": 10
+        }
+      ]
+    },
+    "1675315": {
+      "title": "Love Bite",
+      "assessedAt": "2026-12-25",
+      "confidence": "Medium",
+      "scores": {
+        "writing": 61,
+        "emotion": 52,
+        "pacing": 61,
+        "performances": 73,
+        "rewatch": 63,
+        "critics": 63,
+        "audience": 82
+      },
+      "sources": [
+        {
+          "name": "M Suganth — The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/love-bite/movie-review/136846974.cms",
+          "kind": "Lead critic",
+          "weight": 20
+        },
+        {
+          "name": "Cinema Express",
+          "url": "https://www.cinemaexpress.com/amp/story/tamil/review/2026/Dec/18/love-bite-movie-review-this-zombie-comedy-bites-exactly-what-it-can-chew",
+          "kind": "Second lead critic",
+          "weight": 20
+        },
+        {
+          "name": "India Today",
+          "url": "https://www.indiatoday.in/movies/reviews/story/love-bite-review-santhanam-zombie-comedy-pop-culture-gags-3064238-2026-12-18",
+          "kind": "Additional critic",
+          "weight": 20
+        },
+        {
+          "name": "ChennaiVision",
+          "url": "https://chennaivision.com/love-bite-movie-review/",
+          "kind": "Additional critic",
+          "weight": 20
+        },
+        {
+          "name": "BookMyShow audience ratings",
+          "url": "https://in.bookmyshow.com/movies/CUDD/love-bite/ET00526464",
+          "kind": "Audience",
+          "weight": 10
+        },
+        {
+          "name": "Reddit · r/kollywood audience discussion",
+          "url": "https://www.reddit.com/r/kollywood/comments/1ynnwbs/love_bite_review_megathread/",
+          "kind": "Audience",
+          "weight": 10
+        }
+      ]
+    },
+    "1713187": {
+      "title": "Thagappan",
+      "assessedAt": "2026-12-25",
+      "confidence": "Low",
+      "scores": {
+        "writing": 50,
+        "emotion": 66,
+        "pacing": 47,
+        "performances": 73,
+        "rewatch": 46,
+        "critics": 55,
+        "audience": 90
+      },
+      "sources": [
+        {
+          "name": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/thagappan/movie-review/137012009.cms",
+          "kind": "Lead critic",
+          "weight": 20
+        },
+        {
+          "name": "Tamil Filmibeat",
+          "url": "https://tamil.filmibeat.com/reviews/thagappan-review-in-tamil-jiivas-emotional-drama-is-good-watching-188887.html",
+          "kind": "Second lead critic",
+          "weight": 20
+        },
+        {
+          "name": "Only Kollywood",
+          "url": "https://www.onlykollywood.com/thagappan-movie-review/",
+          "kind": "Additional critic",
+          "weight": 40
+        },
+        {
+          "name": "BookMyShow opening-day audience ratings",
+          "url": "https://in.bookmyshow.com/movies/Chennai/thagappan/ET00523871",
+          "kind": "Audience",
+          "weight": 20
+        }
+      ]
+    },
+    "1810581": {
+      "title": "Family Boy",
+      "assessedAt": "2026-12-25",
+      "confidence": "Medium",
+      "scores": {
+        "writing": 50,
+        "emotion": 61,
+        "pacing": 54,
+        "performances": 63,
+        "rewatch": 49,
+        "critics": 53,
+        "audience": 88
+      },
+      "sources": [
+        {
+          "name": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/family-boy/amp_movie_review/136615411.cms",
+          "kind": "Lead critic",
+          "weight": 20
+        },
+        {
+          "name": "DT Next",
+          "url": "https://www.dtnext.in/amp/story/entertainment/cinema/family-boy-film-review-engaging-tale-of-a-missing-phone-and-a-broken-relationship",
+          "kind": "Second lead critic",
+          "weight": 20
+        },
+        {
+          "name": "Only Kollywood",
+          "url": "https://www.onlykollywood.com/family-boy-movie-review/",
+          "kind": "Additional critic",
+          "weight": 40
+        },
+        {
+          "name": "BookMyShow audience ratings",
+          "url": "https://in.bookmyshow.com/movies/chennai/family-boy/et00526579",
+          "kind": "Audience",
+          "weight": 10
+        },
+        {
+          "name": "Letterboxd audience reactions",
+          "url": "https://letterboxd.com/film/family-boy/",
+          "kind": "Audience",
+          "weight": 10
+        }
+      ]
+    },
+    "1887418": {
+      "title": "Kasi Express",
+      "assessedAt": "2026-12-25",
+      "confidence": "Low",
+      "scores": {
+        "writing": 48,
+        "emotion": 68,
+        "pacing": 49,
+        "performances": 65,
+        "rewatch": 47,
+        "critics": 54,
+        "audience": 66
+      },
+      "sources": [
+        {
+          "name": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/kasi-express/movie-review/137007304.cms",
+          "kind": "Lead critic",
+          "weight": 20
+        },
+        {
+          "name": "DT Next",
+          "url": "https://www.dtnext.in/amp/story/entertainment/cinema/kasi-express-film-review-an-emotional-journey-of-grief-hope-and-destiny-2",
+          "kind": "Second lead critic",
+          "weight": 20
+        },
+        {
+          "name": "Maalai Malar",
+          "url": "https://www.maalaimalar.com/cinema/cinemanews/kasi-express-movie-review",
+          "kind": "Additional critic",
+          "weight": 40
+        },
+        {
+          "name": "Tamil Filmibeat opening-day audience reactions",
+          "url": "https://tamil.filmibeat.com/reviews/kasi-express-audience-review-two-child-actors-steal-the-show-fans-praise-climax-188895.html",
+          "kind": "Audience",
+          "weight": 20
+        }
+      ]
+    },
     "499371": {
       "title": "Titanic",
       "assessedAt": "2026-10-03",
