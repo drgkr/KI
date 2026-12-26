@@ -9,7 +9,8 @@ type CatalogueFilter = "all" | "rated" | "netflix" | "prime" | "sunnxt" | "zee5"
 type CastMember = string | { name: string; character?: string; profile?: string | null };
 type CreditPerson = { name: string; job?: string; profile?: string | null };
 type ProductionCompany = { id: number; name: string; logo?: string | null };
-type Film = { id: number; title: string; originalTitle?: string; year: string; releaseDate: string; runtime?: number; poster?: string; backdrop?: string; genres: string[]; cast: CastMember[]; directors?: CreditPerson[]; producers?: CreditPerson[]; productionCompanies?: ProductionCompany[]; overview: string; watchProviders?: WatchProvider[]; watchLink?: string | null; confidence: "High" | "Medium" | "Low" | null; scores: Scores | null; sourceCount: number; sources?: EvidenceSource[]; ratingStatus?: "rated" | "unrated" | "draft"; isNew?: boolean };
+type PosterCredit = { name: string; url: string };
+type Film = { id: number; title: string; originalTitle?: string; year: string; releaseDate: string; runtime?: number; poster?: string; posterCredit?: PosterCredit; backdrop?: string; genres: string[]; cast: CastMember[]; directors?: CreditPerson[]; producers?: CreditPerson[]; productionCompanies?: ProductionCompany[]; overview: string; watchProviders?: WatchProvider[]; watchLink?: string | null; confidence: "High" | "Medium" | "Low" | null; scores: Scores | null; sourceCount: number; sources?: EvidenceSource[]; ratingStatus?: "rated" | "unrated" | "draft"; isNew?: boolean };
 
 const weights: { key: keyof Scores; label: string; weight: number; short: string }[] = [
   { key: "writing", label: "Writing Quality", weight: 20, short: "WR" },
@@ -53,7 +54,9 @@ function CreditRow({ label, people, companies }: { label: string; people?: Credi
 }
 
 function Poster({ film }: { film: Film }) {
-  if (film.poster) return <img src={film.poster} alt={`${film.title} poster`} loading="lazy" decoding="async" />;
+  const [failedPoster, setFailedPoster] = useState<string>();
+  const poster = film.poster;
+  if (poster && poster !== failedPoster) return <img src={poster} alt={`${film.title} poster`} loading="lazy" decoding="async" onError={() => setFailedPoster(poster)} />;
   return <div className="poster-art" aria-label={`${film.title} poster placeholder`}><span>{film.originalTitle || "தமிழ்"}</span><strong>{film.title}</strong><i>{film.year}</i></div>;
 }
 
@@ -227,6 +230,7 @@ export default function Home() {
       <div className="detail-copy">
         <div className="detail-top"><div><span className="kicker">{film.year} · {film.runtime ? `${film.runtime} MIN · ` : ""}{film.genres.join(" / ")}</span><h2 id="film-detail-title">{film.title}</h2><p className="tamil-title">{film.originalTitle}</p></div><div className={`final-score ${film.scores ? "" : "unrated"}`}><strong>{total(film.scores) ?? "NR"}</strong><span>{film.scores ? "OUT OF 100" : "ASSESSMENT PENDING"}</span></div></div>
         <p className="overview">{film.overview}</p>
+        {film.posterCredit && <p className="poster-credit">Poster source: <a href={film.posterCredit.url} target="_blank" rel="noreferrer">{film.posterCredit.name}</a></p>}
         <div className="cast people-row"><span>CAST</span><div className="people-grid">{film.cast.map((member, index) => { const name = castName(member); const profile = typeof member === "string" ? null : member.profile; return <div className="person-card" key={`${name}-${index}`}><span className="person-photo">{profile ? <img src={profile} alt={name} loading="lazy" decoding="async"/> : castInitials(name)}</span><strong className="person-name">{name}</strong></div>})}</div></div>
         <CreditRow label="DIRECTOR" people={film.directors}/>
         <CreditRow label={film.producers?.length ? "PRODUCER" : "PRODUCTION"} people={film.producers} companies={film.productionCompanies}/>

@@ -9,6 +9,12 @@ const discoveryPages = Math.ceil(maxFilms / 20);
 const detailBatchSize = 20;
 const sunNxtUrl = "https://www.sunnxt.com/";
 const zee5GlobalUrl = "https://www.zee5.com/global/movies/lang/tamil";
+const posterFallbacks = {
+  1810581: {
+    image: "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/family-boy-et00526579-1796716497.jpg",
+    credit: { name: "BookMyShow", url: "https://in.bookmyshow.com/movies/Chennai/family-boy/ET00526579" },
+  },
+};
 const ukWatchProviderOverrides = {
   1465943: {
     link: "https://www.netflix.com/gb/title/82787383",
@@ -103,7 +109,9 @@ for (let start = 0; start < selected.length; start += detailBatchSize) {
       : tmdbUkWatch;
     const alternatePoster = detail.images?.posters?.find(image => image.file_path)?.file_path;
     const alternateBackdrop = detail.images?.backdrops?.find(image => image.file_path)?.file_path;
-    const posterPath = movie.poster_path || detail.poster_path || alternatePoster || movie.backdrop_path || detail.backdrop_path || alternateBackdrop || null;
+    const posterPath = movie.poster_path || detail.poster_path || alternatePoster;
+    const posterFallback = posterPath ? null : posterFallbacks[movie.id];
+    const backdropPosterPath = movie.backdrop_path || detail.backdrop_path || alternateBackdrop;
     const ukProviders = (ukWatch?.flatrate || []).map(provider => ({
       ...provider,
       scope: "uk",
@@ -136,7 +144,8 @@ for (let start = 0; start < selected.length; start += detailBatchSize) {
     year: movie.release_date?.slice(0, 4) || "—",
     releaseDate: movie.release_date || "0000-00-00",
     runtime: detail.runtime,
-    poster: posterPath ? `https://image.tmdb.org/t/p/w500${posterPath}` : null,
+    poster: posterPath ? `https://image.tmdb.org/t/p/w500${posterPath}` : posterFallback?.image || (backdropPosterPath ? `https://image.tmdb.org/t/p/w500${backdropPosterPath}` : null),
+    ...(posterFallback ? { posterCredit: posterFallback.credit } : {}),
     backdrop: movie.backdrop_path ? `https://image.tmdb.org/t/p/original${movie.backdrop_path}` : null,
     genres: detail.genres?.map((genre) => genre.name) || [],
     cast: detail.credits?.cast?.slice(0, 5).map((person) => ({

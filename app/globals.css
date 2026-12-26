@@ -159,5 +159,7 @@ footer{grid-template-columns:.55fr 1.35fr 1fr .55fr;gap:5vw}.disclaimer p{margin
 .detail-modal .person-photo{width:78px;height:78px;border-radius:50%;overflow:hidden;display:grid;place-items:center;margin:0 auto 8px;background:#27404a;color:#f0eadf;font-size:13px;font-weight:700;letter-spacing:.05em}
 .detail-modal .person-photo img{width:100%;height:100%;object-fit:cover}
 .detail-modal .person-name{display:block;color:#c9c5bd;font-size:10px;line-height:1.25;font-weight:500}
+.detail-modal .poster-credit{margin:0 0 20px;color:var(--muted);font-size:.8125rem}
+.detail-modal .poster-credit a{text-decoration:underline;text-underline-offset:.15em}
 footer{grid-template-columns:1fr auto}
 @media(max-width:800px){footer{grid-template-columns:1fr}}
